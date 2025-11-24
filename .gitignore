@@ -1,0 +1,9 @@
+output/*
+!output/.gitkeep
+pki/*
+!pki/.gitkeep
+*.ovpn
+*.log
+*.tmp
+*.swp
+.DS_Store
